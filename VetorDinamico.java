@@ -32,7 +32,7 @@ public class VetorDinamico {
 
     //metodo de redimensionar
     private void redimensionar(double fator){
-        var novo = new [(int)(capacidade * fator)];
+        var novo = new int [(int)(capacidade * fator)];
         for (int i = 0; i < quantidade; i ++){
             novo[i] = elementos[i];
         }
